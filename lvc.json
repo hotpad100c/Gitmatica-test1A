@@ -1,0 +1,28 @@
+{
+  "format": "lvc-manifest-v1",
+  "name": "1A",
+  "sites": [
+    {
+      "id": "main",
+      "name": "1A",
+      "dimension": "minecraft:overworld",
+      "regions": [
+        {
+          "id": "unnamed",
+          "name": "Unnamed",
+          "min": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            32,
+            15,
+            43
+          ]
+        }
+      ],
+      "hash_index": "indexes/main.lvcidx"
+    }
+  ]
+}
