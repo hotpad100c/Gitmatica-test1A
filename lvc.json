@@ -8,7 +8,6 @@
       "dimension": "minecraft:overworld",
       "regions": [
         {
-          "id": "unnamed",
           "name": "Unnamed",
           "min": [
             0,
